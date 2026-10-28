@@ -8,4 +8,4 @@
 
 3. [《AI时代数学credit制度的一种可能性》](AI4MATH/paper-3.md) 及其介绍性文章 [《AI时代支持人类理解的一种办法》](AI4MATH/paper-3-introduction.md)。英文版：[Mathematical Credit in the Age of AI: A Possible Future](AI4MATH/paper-3-en.md) 与 [One Way to Support Mathematical Understanding in the Age of AI](AI4MATH/paper-3-introduction-en.md).
 
-4. [《建设Math 2.0的可信基础设施》](AI4MATH/paper-4.md) 及其介绍性文章 [《形式数学的未来》](AI4MATH/paper-4-introduction.md)。英文版：[Building Trustworthy Infrastructure for Math 2.0](AI4MATH/paper-4-en.md).
+4. [《建设Math 2.0的可信基础设施》](AI4MATH/paper-4.md) 及其介绍性文章 [《形式数学的未来》](AI4MATH/paper-4-introduction.md)。英文版：[Building Trustworthy Infrastructure for Math 2.0](AI4MATH/paper-4-en.md) 与 [The Worlds of Formal Mathematics](AI4MATH/paper-4-introduction-en.md).
